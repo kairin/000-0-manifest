@@ -1,6 +1,6 @@
 # 9 - Tier 999 - Archived
 
-All repositories marked archived in the GitHub inventory, separated from the active listings. Forks remain identified as forks. This table lists 31 archived repositories out of 88 repositories in the GitHub account.
+All repositories marked archived in the GitHub inventory, separated from the active listings. Forks remain identified as forks. This table lists 30 archived repositories out of 92 repositories in the GitHub account.
 
 | Repository | Visibility | Type | State | Default branch | Description |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@ All repositories marked archived in the GitHub inventory, separated from the act
 | [agents](https://github.com/kairin/agents) | Private | Original | Archived | `main` | — |
 | [broadcast](https://github.com/kairin/broadcast) | Public | Original | Archived | `main` | broadcast |
 | [choosing-a-database-2026](https://github.com/kairin/choosing-a-database-2026) | Public | Original | Archived | `main` | Research and adversarial reviews on choosing a database in 2026 |
-| [comfui](https://github.com/kairin/comfui) | Public | Original | Archived | `main` | Google Colab notebook for running ComfyUI |
 | [dialog](https://github.com/kairin/dialog) | Public | Original | Archived | `main` | — |
 | [discord-bluewillow-midjourney-msgs](https://github.com/kairin/discord-bluewillow-midjourney-msgs) | Private | Original | Archived | `main` | discord-bluewillow-msg |
 | [eml-email-extractor](https://github.com/kairin/eml-email-extractor) | Private | Original | Archived | `main` | Extract and archive EML email threads, attachments, inline images, HTML, and PDFs. |
