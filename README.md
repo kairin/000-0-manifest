@@ -56,10 +56,10 @@ flowchart TD
 ```
 
 GitHub account: [@kairin](https://github.com/kairin)<br>
-Inventory retrieved with GitHub CLI (`gh api`) on 2026-11-15.<br>
+Inventory retrieved with GitHub CLI (`gh api`) on 2026-12-19.<br>
 Repositories are sorted alphabetically by repository name (case-insensitive).
 
-**Total: 88 repositories in the published inventory.** This README lists 51 repositories across its tables (51 of 88); [PERSONAL-PROJECTS.md](PERSONAL-PROJECTS.md) provides descriptions for the 10 personal-project entries. Forks and archived repositories are listed in their own documents.
+**Total: 92 repositories in the published inventory.** This README lists 55 repositories across its tables (55 of 92); [PERSONAL-PROJECTS.md](PERSONAL-PROJECTS.md) provides descriptions for the 12 personal-project entries. Forks and archived repositories are listed in their own documents.
 
 ## 1 - Tier 000 - Core, Private
 
@@ -82,6 +82,7 @@ Public repositories with names beginning `000-` and no tier number.
 | [000-0-ASD-STE100](https://github.com/kairin/000-0-ASD-STE100) | Public | Original | Active | `main` | Provides Simplified Technical English writing rules and a prose checker to help readers understand technical documents. |
 | [000-0-ghostty](https://github.com/kairin/000-0-ghostty) | Public | Original | Active | `main` | Ghostty terminal on RHEL 10: Flatpak built from the signed release, bash integration, and the current configuration. Updates run through the update command in 000-0-ai. |
 | [000-0-manifest](https://github.com/kairin/000-0-manifest) | Public | Original | Active | `main` | Lists repositories in the kairin GitHub account, with separate records for forks and archived projects. |
+| [000-0-manifest-core](https://github.com/kairin/000-0-manifest-core) | Public | Original | Active | `main` | Public setup guide for a new device: how the core repositories fit together. |
 | [000-0-tmux-cheat-sheet](https://github.com/kairin/000-0-tmux-cheat-sheet) | Public | Original | Active | `main` | Teaches basic tmux commands to keep AI agents running in separate terminal sessions, even after the terminal closes. |
 
 ## 3 - Tier 111 - Learning
@@ -90,6 +91,7 @@ Learning projects, public or private as the Visibility column shows.
 
 | Repository | Visibility | Type | State | Default branch | Description |
 |---|---|---|---|---|---|
+| [000-111-google-colab](https://github.com/kairin/000-111-google-colab) | Public | Original | Active | `main` | Google Colab learning notebooks for ComfyUI, Ideogram editing and local preparation workflows |
 | [000-111-learn](https://github.com/kairin/000-111-learn) | Public | Original | Active | `main` | Teaches Assembly and Fortran through small game tutorials to build fast programs that run close to the hardware. |
 | [000-111-multi-agent-orchestration-learning](https://github.com/kairin/000-111-multi-agent-orchestration-learning) | Public | Original | Active | `main` | Learning resource for decomposing tasks, coordinating multiple agents, and reviewing handoffs, verification, and integration through historical case studies. Documentation only. |
 
@@ -103,6 +105,8 @@ Personal projects — just for fun. Public or private as the Visibility column s
 | [000-222-chatgpt-bulk-downloader](https://github.com/kairin/000-222-chatgpt-bulk-downloader) | Public | Original | Active | `main` |
 | [000-222-civit-download](https://github.com/kairin/000-222-civit-download) | Private | Original | Active | `main` |
 | [000-222-codex-playwright-cdp](https://github.com/kairin/000-222-codex-playwright-cdp) | Private | Original | Active | `main` |
+| [000-222-comfyui-civitai-metadata](https://github.com/kairin/000-222-comfyui-civitai-metadata) | Public | Original | Active | `main` |
+| [000-222-comfyui-photo-organizer](https://github.com/kairin/000-222-comfyui-photo-organizer) | Public | Original | Active | `main` |
 | [000-222-comfyui-rtx5090](https://github.com/kairin/000-222-comfyui-rtx5090) | Private | Original | Active | `main` |
 | [000-222-enom-projects](https://github.com/kairin/000-222-enom-projects) | Private | Original | Active | `main` |
 | [000-222-image-tools](https://github.com/kairin/000-222-image-tools) | Private | Original | Active | `main` |
